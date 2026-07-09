@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+section{
+    padding: 90px 8%;
+}
+
+.btn{
+    padding: 20px 30px;
+    border: none;
+    border-radius: 20px;
+    background-color: lightblue;
+    margin: 5px auto;
+    font-weight: 700;
+
+}
+
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 8%;
+    background-color: #FFFFFF;
+    background-color: gray;
+    padding: 30px auto;
+    align-items: center;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+}
+
+a{
+    text-decoration: none;
+    color: black;
+}
