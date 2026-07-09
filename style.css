@@ -2,6 +2,7 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
 }
 section{
     padding: 90px 8%;
@@ -16,7 +17,9 @@ section{
     font-weight: 700;
 
 }
-
+.hed-text{
+    font-style: italic;
+}
 
 
 nav{
@@ -40,3 +43,19 @@ a{
     text-decoration: none;
     color: black;
 }
+header{
+    background-image:linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), url("./assets/banner.jpg");
+    height: 90vh;
+    background-size: cover;
+    background-position: center;
+    display: grid;
+    text-align: center;
+    align-items: center;
+}
+.hed-text{
+    color: #FFFFFF;
+}
+header h1{
+    font-size: 70px;
+}
+
