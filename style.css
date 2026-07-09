@@ -43,6 +43,8 @@ a{
     text-decoration: none;
     color: black;
 }
+
+/* hed */
 header{
     background-image:linear-gradient(rgba(0,0,0,.5), rgba(0,0,0,.5)), url("./assets/banner.jpg");
     height: 90vh;
@@ -59,3 +61,36 @@ header h1{
     font-size: 70px;
 }
 
+/* crd */
+
+
+.meet-section{
+    text-align: center;
+    font-size: 50px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.cd-color{
+    color: aqua;
+    font-size: 15px;
+}
+.cadr-contanir{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+.card{
+    border: 2px solid #FFFFFF;
+    background-color: aliceblue;
+    border-radius: 20px;
+}
+
+.card h3, p{
+    padding: 5px 24px;
+}
+.card img{
+    width: 100%;
+    object-fit: cover;
+    border-radius: 20px 20px 0 0;
+}
