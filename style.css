@@ -29,7 +29,6 @@ nav{
     padding: 10px 8%;
     background-color: #FFFFFF;
     /* background-color: gray; */
-    padding: 30px auto;
     align-items: center;
 }
 
@@ -281,4 +280,25 @@ header h1{
 
 .featured-day li::marker{
     color:#fbbf24;
+}
+footer{
+    background-color:#0D1B2A ;
+    padding: 20px 8%;
+    color: #FFFFFF;
+    text-align: center;
+    
+}
+.fut-containr{
+    display: flex;
+    justify-content: space-between;
+}
+.left-fut{
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 20px;
+}
+
+.left-fut li{
+    list-style: none;
+
 }
