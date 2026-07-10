@@ -274,31 +274,16 @@ header h1{
     transform:scale(1.05);
 }
 
-.featured-day .time{
-    color:#fbbf24;
-}
 
-.featured-day li::marker{
-    color:#fbbf24;
-}
-footer{
-    background-color:#0D1B2A ;
-    padding: 20px 8%;
-    color: #FFFFFF;
-    text-align: center;
-    
-}
-.fut-containr{
+.footer-top{
     display: flex;
     justify-content: space-between;
+    padding: 20px 8%;
 }
-.left-fut{
-    display: flex;
-    /* justify-content: space-between; */
-    gap: 20px;
+footer{
+    background-color: #c5c1c1;
+    color:#1d4ed8 ;
 }
-
-.left-fut li{
-    list-style: none;
-
+footer{
+    text-align: center;
 }
