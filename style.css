@@ -12,9 +12,10 @@ section{
     padding: 20px 30px;
     border: none;
     border-radius: 20px;
-    background-color: lightblue;
+    background-color: #2563eb;
     margin: 5px auto;
     font-weight: 700;
+    color: #e5e7eb;
 
 }
 .hed-text{
@@ -27,12 +28,12 @@ nav{
     justify-content: space-between;
     padding: 10px 8%;
     background-color: #FFFFFF;
-    background-color: gray;
+    /* background-color: gray; */
     padding: 30px auto;
     align-items: center;
 }
 
-ul{
+.naver{
     display: flex;
     list-style: none;
     gap: 25px;
@@ -67,8 +68,10 @@ header h1{
 .meet-section{
     text-align: center;
     font-size: 50px;
-    font-weight: 600;
     margin-bottom: 30px;
+}
+.meet-section p{
+    font-size: 15px;
 }
 
 .cd-color{
@@ -86,11 +89,136 @@ header h1{
     border-radius: 20px;
 }
 
-.card h3, p{
+.card h3, 
+.card p{
     padding: 5px 24px;
 }
 .card img{
     width: 100%;
     object-fit: cover;
     border-radius: 20px 20px 0 0;
+}
+/* PRICE CARD CONTAINER */
+
+.price-card-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    margin-top: 50px;
+    align-items: center;
+}
+
+/* CARD */
+
+.price-card{
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+    transition: .35s ease;
+}
+
+/* Hover */
+
+.price-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,.18);
+}
+
+
+
+.price-card p:first-child{
+    font-size:14px;
+    color:#6b7280;
+    font-weight:600;
+    text-transform:uppercase;
+    letter-spacing:1px;
+}
+
+
+.price-card h3{
+    font-size:52px;
+    margin:12px 0;
+    color:#111827;
+}
+
+
+.price-card p:nth-child(3){
+    color:#9ca3af;
+    margin-bottom:25px;
+}
+
+
+.price-card ul{
+    list-style: disc;
+    padding-left:22px;
+    margin-bottom:30px;
+}
+
+.price-card li{
+    color:#4b5563;
+    margin-bottom:12px;
+    line-height:1.6;
+}
+
+.price-card li::marker{
+    color:#3b82f6;
+}
+
+
+.price-card button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.price-card button:hover{
+    background:#1d4ed8;
+}
+
+
+
+
+.featured{
+    background: linear-gradient(135deg,#111111,#2b2b2b);
+    color:white;
+    transform: scale(1.05);
+    box-shadow:0 25px 50px rgba(0,0,0,.35);
+}
+
+.featured:hover{
+    transform:scale(1.07) translateY(-8px);
+}
+
+.featured h3,
+.featured p{
+    color:white;
+}
+
+.featured p:nth-child(3){
+    color:#d1d5db;
+}
+
+.featured li{
+    color:#e5e7eb;
+}
+
+.featured li::marker{
+    color:#f59e0b;
+}
+
+.featured button{
+    background:#f59e0b;
+    color:#111827;
+}
+
+.featured button:hover{
+    background:#fbbf24;
 }
