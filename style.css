@@ -75,7 +75,7 @@ header h1{
 }
 
 .cd-color{
-    color: aqua;
+    color: #3B82F6;
     font-size: 15px;
 }
 .cadr-contanir{
@@ -98,7 +98,7 @@ header h1{
     object-fit: cover;
     border-radius: 20px 20px 0 0;
 }
-/* PRICE CARD CONTAINER */
+/* price card contanir */
 
 .price-card-container{
     display: grid;
@@ -108,7 +108,6 @@ header h1{
     align-items: center;
 }
 
-/* CARD */
 
 .price-card{
     background: #ffffff;
@@ -118,7 +117,7 @@ header h1{
     transition: .35s ease;
 }
 
-/* Hover */
+/* hover */
 
 .price-card:hover{
     transform: translateY(-10px);
@@ -221,4 +220,65 @@ header h1{
 
 .featured button:hover{
     background:#fbbf24;
+}
+
+/* new  add*/
+.schedule{
+    background:#f8fafc;
+}
+
+.schedule-container{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.schedule-card{
+    background:white;
+    padding:30px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.schedule-card:hover{
+    transform:translateY(-8px);
+}
+
+.schedule-card h3{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.time{
+    color:#2563eb;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.schedule-card ul{
+    padding-left:20px;
+}
+
+.schedule-card li{
+    margin-bottom:12px;
+}
+
+.schedule-card li::marker{
+    color:#2563eb;
+}
+
+.featured-day{
+    background:#111827;
+    color:white;
+    transform:scale(1.05);
+}
+
+.featured-day .time{
+    color:#fbbf24;
+}
+
+.featured-day li::marker{
+    color:#fbbf24;
 }
